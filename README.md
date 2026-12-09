@@ -5,19 +5,19 @@
 **Do coding agents' "all tests pass" claims hold?<br>
 Agent pull requests checked against CI in 2025 and 2026, and the tool that checked them.**
 
-[![CI](https://github.com/amos689/testreceipt/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amos689/testreceipt/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/amos689/testreceipt?label=release&color=d9822b)](https://github.com/amos689/testreceipt/releases)
+[![CI](https://github.com/Fanglei-Liu/testreceipt/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fanglei-Liu/testreceipt/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/Fanglei-Liu/testreceipt?label=release&color=d9822b)](https://github.com/Fanglei-Liu/testreceipt/releases)
 [![MIT license](docs/assets/badges/license.svg)](LICENSE)
 [![Python 3.11 to 3.14](docs/assets/badges/python.svg)](pyproject.toml)
 
 [![Study: agent pull requests from 2025 and 2026](docs/assets/badges/study.svg)](docs/study.md)
 [![GitHub Action, report-only by default](docs/assets/badges/action.svg)](#the-tool)
 [![Claude Code Stop hook](docs/assets/badges/hook.svg)](#the-tool)
-[![Tested on Windows, Linux and macOS](docs/assets/badges/platforms.svg)](https://github.com/amos689/testreceipt/actions/workflows/ci.yml)
+[![Tested on Windows, Linux and macOS](docs/assets/badges/platforms.svg)](https://github.com/Fanglei-Liu/testreceipt/actions/workflows/ci.yml)
 
 [The study](docs/study.md) · [The tool](#the-tool) ·
-[Releases](https://github.com/amos689/testreceipt/releases) ·
-[Feedback](https://github.com/amos689/testreceipt/issues/new)
+[Releases](https://github.com/Fanglei-Liu/testreceipt/releases) ·
+[Feedback](https://github.com/Fanglei-Liu/testreceipt/issues/new)
 
 </div>
 
@@ -66,7 +66,7 @@ The misses came from two sources:
 So by default it reports and never fails a build.
 
 ```bash
-uvx --from git+https://github.com/amos689/testreceipt@v0.1.0 testreceipt claims --pr owner/repo#123
+uvx --from git+https://github.com/Fanglei-Liu/testreceipt@v0.1.0 testreceipt claims --pr owner/repo#123
 ```
 
 **Check what a pull request says against its tests:**
@@ -107,7 +107,7 @@ testreceipt check --base main --run "python -m pytest -q"
 
 ```yaml
 - run: python -m pytest --junitxml=report.xml
-- uses: amos689/testreceipt@v0.1.0
+- uses: Fanglei-Liu/testreceipt@v0.1.0
   if: always()
   with:
     junit: report.xml
@@ -121,7 +121,7 @@ contradict the claim, or when no run since the last edit backs it. The hook then
 back once to run them. Its precision has not been measured.
 
 ```
-/plugin marketplace add amos689/testreceipt
+/plugin marketplace add Fanglei-Liu/testreceipt
 /plugin install testreceipt@testreceipt
 ```
 

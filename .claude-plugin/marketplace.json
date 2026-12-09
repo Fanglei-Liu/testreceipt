@@ -1,8 +1,8 @@
 {
   "name": "testreceipt",
   "owner": {
-    "name": "amos689",
-    "url": "https://github.com/amos689"
+    "name": "Fanglei-Liu",
+    "url": "https://github.com/Fanglei-Liu"
   },
   "description": "testreceipt: check that 'tests pass' is backed by a test run.",
   "plugins": [
